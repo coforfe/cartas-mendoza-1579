@@ -1,0 +1,16 @@
+Renglones: 104; renglones en que la lectura y los signos no coinciden: 0
+
+Carta | palabras en cifra | enteras | con hueco | enteras (%)
+27-5-1578 (imagen 92) | 60 | 53 | 7 | 88.3
+15-1-1579 (imagen 160) | 53 | 53 | 0 | 100.0
+11-2-1579 (imágenes 170-171) | 129 | 118 | 11 | 91.5
+23-2-1579 (imágenes 174-175) | 113 | 86 | 27 | 76.1
+31-3-1579 (imágenes 184-185) | 173 | 102 | 71 | 59.0
+26-2-1579 (imagen 176, la apartada) | 83 | 65 | 18 | 78.3
+Total | 611 | 477 | 134 | 78.1
+
+Palabras que van enteras en claro (que, Gu, V.m., Co., fo…), no contadas arriba: 78
+Palabras con z (todas salen del 26, que también vale a): hazer haze hizo dezir razon razon*
+Grupos partidos a mano con «|»: 170.3:2|22. 170.11:2|17 170.14:2|19. 175.2:2|19 175.13:2|19
+
+Con hueco: 092:sl*{el} 092:tenho*{tengo} 092:posiple*{posible} 092:pir*{por} 092:haha*{haga} 092:elo*{ello} 092:puciere*{pudiere} 170:eeta*{esta} 170:secrecto*{secreto} 170:den*{de} 170:qu*{que} 170:qu*{que} 170:aunu[que]*{aun[que]} 170:trataua* 170:nauioe*{nauios} 170:ciercto*{cierto} 170:(n)o* 170:(pe)rdido* 174:asisado*{auisado} 174:la*{lo} 174:apretose* 174:podslle* 174:hater*{hazer} 174:lurla*{burla} 174:slbsllaco* 174:ao* 174:come*{como} 174:poa*{por} 174:ta*{esta} 174:euios*{nauios} 174:euyos*{suyos} 174:asegurals*{asegurarlos} 174:eitrse* 174:tuus* 174:uiso*{auiso} 174:nenian*{uenian} 174:ms*{me} 174:recio*{parecio} 174:t(i)enpo* 174:puss*{pusse} 174:huia*{huuia} 174:u[que]*{[que]} 174:cuesen*{fuesen} 174:superior(es)* 174:asetos*{a_estos} 184:me* 184:qaiatado*{quitado} 184:da*lles 184:naee* 184:dando* 184:prendado* 184:odro*{otro} 184:algono*{alguno} 184:aa* 184:baaallero* 184:anfdee* 184:eeta*{esta} 184:esruicio*{seruicio} 184:ecad* 184:noncuiaa* 184:yy* 184:quie* 184:ee* 184:sequir*{seguir} 184:eegursrida*{seguridad} 184:su* 184:opinien*{opinion} 184:aa* 184:n* 184:cosae*{cosas} 184:esria*{seria} 184:pareec* 184:ec* 184:pania*{conpania} 184:paqticular*{particular} 184:dea* 184:yngleees*{yngleses} 184:poeden*{pueden} 184:sor*{ser} 184:laededaeyud* 184:ea* 184:parts*{parte} 184:rengaa* 184:adrau* 184:cuenda* 184:ea* 184:mo* 184:na* 184:e* 184:razon* 184:n* 184:partando* 184:sra* 184:edas* 184:cusa*{cosa} 184:canuininiende*{conueniente} 184:platicae*{platicas} 184:aneide* 184:emodelara* 184:primeca*{primera} 184:ocason*{ocasion} 184:eecriuiere*{escriuiere} 184:aluidarse*{oluidarse} 184:desenficar* 184:cuydada*{cuydado} 184:diene*{tiene} 184:auisa(r)* 184:despachoe*{despachos} 184:adifea* 184:ndes* 184:dano* 184:sdgieee* 184:necesacio*{necesario} 184:sardo* 184:eta*{esta} 184:dilidencia*{diligencia} 176:n* 176:paecaso* 176:podida*{podido} 176:seruida*{seruido} 176:coma*{como} 176:cosas* 176:ymportaucia*{ymportancia} 176:discuydo*{descuydo} 176:e(l)* 176:negocie*{negocio} 176:trata* 176:cuen*{buen} 176:subeso*{suceso} 176:(s)e* 176:le* 176:tendrra*{tendra} 176:seruida*{seruido} 176:aeienpo*{tienpo}

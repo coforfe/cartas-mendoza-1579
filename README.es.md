@@ -2,7 +2,8 @@
 
 [English](README.md) · **Español**
 
-> **Estado: leída.** La tabla se ha rehecho solo con la cifra y se ha probado en una carta entera apartada antes de buscar ninguna tabla. Con la tabla tal cual, **74 de las 84 palabras (88 %)** de esa carta salen como palabras castellanas de la época con un número dudoso como mucho, y 63 (75 %) sin ninguno. Ninguna de 1.000 barajadas de sus números se acerca. **No hemos encontrado ninguna lectura anterior de estas cifras.**
+> **Estado: leída.** La tabla se ha rehecho solo con la cifra y se ha probado en una carta entera apartada antes de buscar ninguna tabla. Con la tabla tal cual, **74 de las 84 palabras (88 %)** de esa carta salen como palabras castellanas de la época con un número dudoso como mucho, y 63 (75 %) sin ninguno. Ninguna de 1.000 barajadas de sus números se acerca.
+> **Las seis cartas** están ya leídas palabra por palabra, en español y en inglés: **477 de las 611 palabras en cifra (78,1 %) salen enteras**; las otras 134 tienen alguna letra suplida, corregida o dudosa. Un programa comprueba que la lectura sale de los signos. **No hemos encontrado ninguna lectura anterior de estas cifras.**
 
 Es un estudio histórico y lingüístico. «Cifra», «clave» y «descifrar» se refieren solo a estas cartas, de hace casi 450 años.
 
@@ -23,7 +24,33 @@ Es un estudio histórico y lingüístico. «Cifra», «clave» y «descifrar» s
 - El mismo tomo tiene otras dos cifras (la de signos de Mendoza y la de don Juan de Austria). Se estudian aparte y aquí no se copian.
 - La *CODOIN* 51 imprimió estas cartas dejando la cifra en blanco. Una nota de Cyphersolver (`research/hunt_2026-12-22/print/README.md`) dice que no se habían localizado los originales. MSS/7549 no está en el catálogo de Cyphersolver (comprobado el 1-1-2027).
 
-## La tabla (v1)
+## Lectura de las seis cartas (copia v2, tabla v2)
+
+- Lectura por palabras, renglón a renglón: [`transcripcion/lectura_v2.txt`](transcripcion/lectura_v2.txt). Lectura seguida en español: [`transcripcion/lectura_seguida_v2.md`](transcripcion/lectura_seguida_v2.md). Traducción inglesa: [`transcripcion/lectura_en.md`](transcripcion/lectura_en.md).
+- Regla: toda letra suplida, corregida o dudosa hace **hueco** en su palabra (marca `*`). Las palabras que van enteras en claro (*que*, *Gu.*, *V.m.* …) no se cuentan: son 78.
+- [`analisis/comprobar_lectura.py`](analisis/comprobar_lectura.py) comprueba, renglón a renglón, que la lectura da las mismas letras que los signos de la copia v2 leídos con la tabla v2 (0 renglones distintos), y cuenta las palabras: [`resultados/recuento_lectura_v2.txt`](resultados/recuento_lectura_v2.txt). [`analisis/comprobar_seguida.py`](analisis/comprobar_seguida.py) comprueba que la lectura seguida dice, letra por letra, lo mismo que la lectura por palabras (2.487 letras, iguales).
+
+| Carta | Palabras en cifra | Enteras | Con hueco | Enteras (%) |
+|:--|:-:|:-:|:-:|:-:|
+| 27-5-1578 (imagen 92) | 60 | 53 | 7 | 88,3 |
+| 15-1-1579 (imagen 160) | 53 | 53 | 0 | 100,0 |
+| 11-2-1579 (imágenes 170-171) | 129 | 118 | 11 | 91,5 |
+| 23-2-1579 (imágenes 174-175) | 113 | 86 | 27 | 76,1 |
+| 31-3-1579 (imágenes 184-185) | 173 | 102 | 71 | 59,0 |
+| 26-2-1579 (imagen 176, apartada) | 83 | 65 | 18 | 78,3 |
+| **Total** | **611** | **477** | **134** | **78,1** |
+
+- La carta apartada da aquí el 78,3 % y en la prueba de abajo el 88,1 % porque las reglas son distintas: la prueba admitía un número dudoso por palabra; aquí cualquier letra corregida hace hueco, y su copia es la v2.
+- La imagen 185 es la página floja: la letra es rápida y la copia A confunde a menudo el 8 con trazo de z (*e*) y el 8 solo (*s*). Solo sus dos primeros renglones se han vuelto a mirar en la imagen. Cómo se parten en palabras sus letras sin leer es estimación nuestra; su número de palabras es aproximado.
+
+Algunos pasajes (ortografía de la época):
+
+- 27-5-1578: «Gu. me escrive sobre el salitre y cuerda, y como tengo avisado por otras, no es posible sacarlo ni la cuerda sino es con dificultad, poco a poco, en muchas veces.»
+- 11-2-1579: «… las tramas a que Ga. enbió a Casimiro no an rugido hasta agora.»
+- 23-2-1579: «En otras he avisado lo que Casimiro a hecho aquí, que no a sido cosa de ymportancia, ni cantidad la del dinero que llevava, por ser solo el de los presentes que le an hecho …»
+- 31-3-1579: «Han me dicho que Gu., y con mucha razón, a quitado la conpañía de yngleses a Mufete.»
+
+## La tabla (v1, y lo que añade la v2)
 
 Las vocales y la **s** llevan una cifra cada una, con variantes marcadas; las consonantes son los números **del 11 al 26 por orden alfabético**.
 
@@ -35,18 +62,28 @@ Las vocales y la **s** llevan una cifra cada una, con variantes marcadas; las co
 - **que** va en claro, como *qu* con raya de abreviatura; hay pocas sílabas más en claro (*Gu*, *ra*, *fo*, *Na*, *Co*, *Gi*).
 - Tabla completa con notas: [`resultados/tabla_v1.tsv`](resultados/tabla_v1.tsv). Inventario de signos: [`transcripcion/signos.md`](transcripcion/signos.md).
 
+**La tabla v2** ([`resultados/tabla_v2.tsv`](resultados/tabla_v2.tsv); lector en [`analisis/tabla_v2.py`](analisis/tabla_v2.py)) conserva todos los valores de la v1 y añade lo visto al volver a mirar la copia A frente a las imágenes:
+
+- **La «*i* de más» tras el 8 es un trazo de la *s*, no una letra.** Muchos 8 llevan arriba un rabo que parece un 6; la copia A lo escribió `86`. En las imágenes es un solo signo (`8c` en la copia v2) y vale *s*: *las, mas, es, cosa, demas, Ganteses, suyos, presentes, descuydado*, y en la carta apartada *caso, se, seruido, supito*. Un 8 seguido de un 6 suelto es *s* + *i* (*sino, si, sido, casi*).
+- **El «2 con lazo» y el 26 no se distinguen con seguridad** en las imágenes. El 26 se lee *a*, y *z* solo donde la palabra lo pide: *hazer, haze, hizo, dezir, razon* (dos veces). En la carta apartada, un 26 de 6 alto vale *a* (*falta*).
+- Dos rayitas encima de un signo doblan su letra (*ll* en *lleuan, vituallas, ello, lleuaua, llego, pedille*). Dos rayitas debajo («//») lo anulan: es una corrección del secretario y no se lee.
+- Dos 6 juntos son una sola *i*. Cinco grupos se parten a mano donde la regla voraz los parte mal: `2|22` (*sacar*), `2|17` (*al*), `2|19` tres veces (*an*).
+- Las sílabas en claro son abreviaturas de significado no resuelto: *Gu.* (quizá el gobernador de Gravelinas; NO VERIFICADO), *Ga.*, *Co.*, *fo.*, *Na.*, *na.*, *ra*, *Ci.* V.m. (*vuestra merced*) también va en cifra, como 9 18.
+
+**La copia v2** ([`transcripcion/copia_v2.txt`](transcripcion/copia_v2.txt)) la hace [`analisis/hacer_copia_v2.py`](analisis/hacer_copia_v2.py) a partir de la copia A. Cambian 63 renglones, cada uno con su motivo en [`transcripcion/cambios_v2.tsv`](transcripcion/cambios_v2.tsv). La copia A y la copia congelada de la carta apartada no se tocan. En los renglones que no se han vuelto a mirar solo se aplica la regla «`86` junto es `8c`», y se dice.
+
 ## La carta apartada (26-2-1579), leída con la tabla tal cual
 
 > … al particular de … cuñado … no se ha podido saber, y a sido Dios seruido que se muriese ayer y casi supito, quien me aduirtio de esto como de otras cosas de harta ymportancia, cosa que siento mucho por la falta que me hara, aunque por mi parte no aura descuydo en aclarar el negocio el que trata … Plega a Dios tenga buen suceso, que pues se le emprenda se puede esperar que tendra buen fin, y hasta agora el es seruido de ayudar con el tienpo.
 
 Comprobación palabra a palabra: [`resultados/prueba_apartada_palabras.tsv`](resultados/prueba_apartada_palabras.tsv).
 
-## Una muestra de las cartas de trabajo (lectura en bruto, sin editar)
+## Contexto
 
-- 15-1-1579: «… por las demostraciones que aquí se ven, que son bastantísimas para dar harta sospecha … porque yo no duermo en este particular, que me a costado harto trabajo.»
-- 11-2-1579: «… dado orden con gran secreto que de ninguna manera dexen sacar del reyno … castigando a los que las lleuan y prendiendo a los yngleses que pasaren … por no tener cifra no se lo digo …»
-- Las partes en claro de esas cartas hablan de *Mons. de Simier* y de la venida del duque de Alençon a Inglaterra (1579).
-- Lectura en bruto de todos los renglones de trabajo: [`resultados/lectura_entrenamiento_v1.txt`](resultados/lectura_entrenamiento_v1.txt).
+- **Alonso de Curiel** llevaba desde Calais el dinero y los recados del rey para Gravelinas, la plaza de la costa flamenca que acababa de volver a Felipe II con su gobernador, La Motte. Ver los dos estudios del mismo tomo: [carta-curiel-1578](https://github.com/coforfe/carta-curiel-1578) y [cartas-mendoza-1578](https://github.com/coforfe/cartas-mendoza-1578). En el segundo, la cifra de signos de Mendoza ya habla del salitre y del capitán Moffet (*Mufete*), que pasaba soldados ingleses.
+- **Casimiro** es, inferimos, Juan Casimiro del Palatinado, que estuvo en Inglaterra en enero y febrero de 1579. **Fresingas** es, inferimos, Flesinga (Vlissingen).
+- Las partes en claro de estas cartas hablan de *Mons. de Simier* y de la venida del duque de Alençon a Inglaterra (1579).
+- Lectura en bruto de los renglones de trabajo con la tabla v1, antes de la copia v2: [`resultados/lectura_entrenamiento_v1.txt`](resultados/lectura_entrenamiento_v1.txt).
 
 ## Cómo se hizo y se comprobó
 
@@ -60,11 +97,10 @@ Comprobación palabra a palabra: [`resultados/prueba_apartada_palabras.tsv`](res
 
 ## Comprobado, inferido y NO VERIFICADO
 
-- **Comprobado:** la copia frente a las imágenes; la tabla en la carta apartada; los controles de arriba.
-- **Inferido:** que el «2 con lazo» y la «z con cola» son variantes de la *a*, y que el *26* es la *z* (por *hazer*; en la carta apartada un *26* vale *a*, en *falta*). En la copia A de las cartas de trabajo el «2 con lazo» se copió como *26*; desde la carta apartada se separan.
-- **Dudoso:** tras un 8 atravesado sale a menudo una *i* de más (*sie* por *se*, *siiento* por *siento*); puede que el 8 atravesado lleve un rasgo que se copió como 6. Hay que mirarlo en las imágenes.
-- **NO VERIFICADO:** quién era Alonso de Curiel (un oficial del rey en Flandes, según notas secundarias que no hemos comprobado); quién murió «ayer» en la carta apartada.
-- Queda por hacer: una copia B a ciegas y una lectura editada y traducida de todas las cartas.
+- **Comprobado:** la copia frente a las imágenes (copia v2 y sus motivos); la tabla en la carta apartada; los controles de arriba; que la lectura de las seis cartas sale de los signos (dos programas).
+- **Inferido:** que el «2 con lazo» y la «z con cola» son variantes de la *a*; que el *26* es *z* en las seis palabras de arriba; que el 8 con rabo es *s*; quiénes son *Casimiro*, *Fresingas* y *Mufete*.
+- **NO VERIFICADO:** el significado de las abreviaturas en claro (*Gu.*, *Ga.*, *Co.*, *fo.*, *Na.*, *ra*, *Ci.*); quién murió «ayer» en la carta apartada.
+- Queda por hacer: volver a copiar la imagen 185 desde la imagen; una copia B a ciegas.
 
 ## Licencia
 

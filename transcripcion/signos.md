@@ -17,6 +17,17 @@ Nombres fijos usados en la copia. Se anotan las marcas tal como se ven; si son h
 | `8-` | 8 atravesado por una raya horizontal (distinto de `8=`, que lleva un trazo de z encima). Separado el 1-1-2027 tras volver a mirar la 185, L1 |
 | `[qu]` | «qu» en claro con una raya de abreviatura encima: se lee «que» |
 
+## Signos y marcas añadidos en la copia v2 (1-1-2027, tras volver a mirar las imágenes)
+
+| Nombre en la copia v2 | Cómo se ve |
+|:-:|:--|
+| `8c` | 8 con un rabo pegado arriba que parece un 6. La copia A lo escribió `86` (junto). Es un solo signo y vale *s*; explica la «i de más» tras el 8 |
+| `''` detrás de un signo | dos rayitas encima del signo: la letra va doble (`17''` = *ll*) |
+| `[×36]` | signos con dos rayitas debajo («//»): anulados por el secretario; no se leen |
+| `2\|19` | la raya vertical no es del original: dice cómo se parte el grupo cuando la regla voraz lo partiría mal |
+
+Cada cambio de la copia A a la copia v2, con su motivo: [`cambios_v2.tsv`](cambios_v2.tsv).
+
 ## Cómo se escribe la copia
 
 - Un renglón del manuscrito por línea, con `L<n>` delante.

@@ -1,0 +1,45 @@
+# Tabla v2 de la cifra de números de Bernardino de Mendoza (BNE MSS/7549), 1-1-2027.
+# Es la tabla v1 (resultados/tabla_v1.tsv) con lo visto al volver a mirar las imágenes: el 8 con rabo,
+# las marcas de anulado y de letra doble, y el 26, que no se distingue bien del 2 con lazo.
+# signo<TAB>letra<TAB>nota
+# Vocales y s: una cifra, con variantes marcadas (homófonos)
+2	a
+2e	a	2 con un lazo pequeño
+Z	a	z con lazo por debajo
+4	a	forma «ɥ» de la mano de la 185; probable variante del 2
+26	a o z	2 con el 6 alto. No se distingue con seguridad del 2 con lazo: se lee a, salvo donde la palabra pide z (hazer, haze, hizo, razon, diez); ver el README
+3	e
+3=	e	3 con raya encima
+8=	e	8 con trazo de z encima (ȣ)
+6	i
+6o	i	6 con lazo
+66	i	dos 6 juntos
+7	o
+7=	o	7 cruzado con cola
+7x	o	7 con el rabo cruzado
+9	u	también v
+9o	u	9 con lazo pequeño; también v
+8	s
+8-	s	8 atravesado por una raya recta
+8c	s	8 con un rabo pegado arriba que parece un 6; en la copia A, «86». Es la «i de más tras el 8 atravesado»: es un trazo de la s, no una letra
+# Consonantes: del 11 al 26 por orden alfabético
+11	b
+12	c
+13	d
+14	f
+15	g
+16	h
+17	l
+18	m
+19	n
+20	p
+21	q
+22	r
+23	t
+24	x	dexen, trabaxo
+25	y
+# Marcas
+''	(doble)	dos rayitas encima de un signo: la letra va doble (17'' = ll; 14'' = ff)
+[×…]	(nada)	signos con «//» debajo: anulados por el secretario
+|	(nada)	solo dice cómo se parte un grupo cuando la regla voraz lo parte mal (2|19 = a n, no q u)
+1	?	1 solo al final del renglón o en el lomo: número cortado

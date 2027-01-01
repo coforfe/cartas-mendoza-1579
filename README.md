@@ -2,7 +2,8 @@
 
 **English** · [Español](README.es.md)
 
-> **Status: read.** The key was rebuilt from the cipher alone and then tested on a whole letter set aside before any key was sought. With the key as it stood, **74 of the 84 words (88 %)** of that letter come out as Spanish words of the period with at most one doubtful number, and 63 (75 %) with none. None of 1,000 shuffles of its numbers gets close. **We have found no earlier reading of these ciphers.**
+> **Status: read.** The key was rebuilt from the cipher alone and then tested on a whole letter set aside before any key was sought. With the key as it stood, **74 of the 84 words (88 %)** of that letter come out as Spanish words of the period with at most one doubtful number, and 63 (75 %) with none. None of 1,000 shuffles of its numbers gets close.
+> **All six letters** are now read word by word, in Spanish and English: **477 of the 611 words in cipher (78.1 %) come out whole**; the other 134 have at least one supplied, corrected or doubtful letter. A program checks that the reading comes from the signs. **We have found no earlier reading of these ciphers.**
 
 This is a historical and linguistic study. “Cipher”, “key” and “decipher” refer only to these letters, almost 450 years old.
 
@@ -23,7 +24,33 @@ This is a historical and linguistic study. “Cipher”, “key” and “deciph
 - The same volume holds two other ciphers (Mendoza's cipher of signs and Don Juan of Austria's). They are studied elsewhere and are not copied here.
 - *CODOIN* 51 printed these letters but left the cipher blank. A note in Cyphersolver (`research/hunt_2026-12-22/print/README.md`) says the originals had not been located. MSS/7549 is not in Cyphersolver's catalogue (checked on 1 January 2027).
 
-## The key (table v1)
+## Reading of the six letters (copy v2, table v2)
+
+- Word-by-word reading, line by line: [`transcripcion/lectura_v2.txt`](transcripcion/lectura_v2.txt). Continuous reading in Spanish: [`transcripcion/lectura_seguida_v2.md`](transcripcion/lectura_seguida_v2.md). English translation: [`transcripcion/lectura_en.md`](transcripcion/lectura_en.md).
+- Rule: any letter supplied, corrected or doubtful makes its word a **gap** (marked `*`). Words written wholly in clear (*que*, *Gu.*, *V.m.* …) are not counted: 78 of them.
+- [`analisis/comprobar_lectura.py`](analisis/comprobar_lectura.py) checks, line by line, that the reading gives the same letters as the signs of copy v2 read with table v2 (0 lines differ), and counts the words: [`resultados/recuento_lectura_v2.txt`](resultados/recuento_lectura_v2.txt). [`analisis/comprobar_seguida.py`](analisis/comprobar_seguida.py) checks that the continuous reading says, letter by letter, the same as the word reading (2,487 letters, equal).
+
+| Letter | Words in cipher | Whole | With a gap | Whole (%) |
+|:--|:-:|:-:|:-:|:-:|
+| 27 May 1578 (image 92) | 60 | 53 | 7 | 88.3 |
+| 15 Jan 1579 (image 160) | 53 | 53 | 0 | 100.0 |
+| 11 Feb 1579 (images 170-171) | 129 | 118 | 11 | 91.5 |
+| 23 Feb 1579 (images 174-175) | 113 | 86 | 27 | 76.1 |
+| 31 Mar 1579 (images 184-185) | 173 | 102 | 71 | 59.0 |
+| 26 Feb 1579 (image 176, held out) | 83 | 65 | 18 | 78.3 |
+| **Total** | **611** | **477** | **134** | **78.1** |
+
+- The held-out letter gives 78.3 % here and 88.1 % in the test below because the rules differ: the test allowed one doubtful number per word; here any corrected letter makes a gap, and its copy is copy v2.
+- Image 185 is the weak page: the hand is fast and copy A often mixes up the 8 with a z on top (*e*) and the plain 8 (*s*). Only its first two lines were checked again on the image. How its unread letters are cut into words is our estimate, so its count of words is approximate.
+
+A few passages (spelling of the time):
+
+- 27 May 1578: «Gu. me escrive sobre el salitre y cuerda, y como tengo avisado por otras, no es posible sacarlo ni la cuerda sino es con dificultad, poco a poco, en muchas veces.»
+- 11 Feb 1579: «… las tramas a que Ga. enbió a Casimiro no an rugido hasta agora.»
+- 23 Feb 1579: «En otras he avisado lo que Casimiro a hecho aquí, que no a sido cosa de ymportancia, ni cantidad la del dinero que llevava, por ser solo el de los presentes que le an hecho …»
+- 31 Mar 1579: «Han me dicho que Gu., y con mucha razón, a quitado la conpañía de yngleses a Mufete.»
+
+## The key (table v1, and what table v2 adds)
 
 Vowels and **s** have one digit each, with marked variants; the consonants are the numbers **11 to 26 in alphabetical order**.
 
@@ -35,18 +62,28 @@ Vowels and **s** have one digit each, with marked variants; the consonants are t
 - **que** is written in clear as *qu* with an abbreviation stroke; a few other syllables are also in clear (*Gu*, *ra*, *fo*, *Na*, *Co*, *Gi*).
 - Full table with notes: [`resultados/tabla_v1.tsv`](resultados/tabla_v1.tsv). Sign inventory: [`transcripcion/signos.md`](transcripcion/signos.md).
 
+**Table v2** ([`resultados/tabla_v2.tsv`](resultados/tabla_v2.tsv), reader in [`analisis/tabla_v2.py`](analisis/tabla_v2.py)) keeps every value of v1 and adds what was seen when copy A was checked again against the images:
+
+- **The “extra *i*” after the 8 is a stroke of the *s*, not a letter.** Many 8s carry a flag on top that looks like a 6; copy A wrote it `86`. On the images it is one sign (`8c` in copy v2) and reads *s*: *las, mas, es, cosa, demas, Ganteses, suyos, presentes, descuydado*, and in the held-out letter *caso, se, seruido, supito*. A loose 8 followed by a 6 is *s* + *i* (*sino, si, sido, casi*).
+- **“2 with a loop” and 26 cannot be told apart with certainty** on the images. 26 is read *a*, and *z* only where the word asks for it: *hazer, haze, hizo, dezir, razon* (twice). In the held-out letter a 26 with a tall 6 stands for *a* (*falta*).
+- Two small strokes over a sign double its letter (*ll* in *lleuan, vituallas, ello, lleuaua, llego, pedille*). Two strokes under signs (“//”) cancel them: the secretary's correction, not read.
+- Two 6s together are one *i*. Five groups are split by hand where the greedy rule splits them wrongly: `2|22` (*sacar*), `2|17` (*al*), `2|19` three times (*an*).
+- The clear syllables are abbreviations whose meaning is not settled: *Gu.* (perhaps the governor of Gravelines; NOT VERIFIED), *Ga.*, *Co.*, *fo.*, *Na.*, *na.*, *ra*, *Ci.* V.m. (*Vuestra merced*) is also written in cipher, as 9 18.
+
+**Copy v2** ([`transcripcion/copia_v2.txt`](transcripcion/copia_v2.txt)) is made by [`analisis/hacer_copia_v2.py`](analisis/hacer_copia_v2.py) from copy A. 63 lines change, each with its reason in [`transcripcion/cambios_v2.tsv`](transcripcion/cambios_v2.tsv). Copy A and the frozen copy of the held-out letter are not touched. Lines not checked again only get the rule “`86` written together is `8c`”, marked as such.
+
 ## The held-out letter (26 February 1579), read with the key as it stood
 
 > … al particular de … cuñado … no se ha podido saber, y a sido Dios seruido que se muriese ayer y casi supito, quien me aduirtio de esto como de otras cosas de harta ymportancia, cosa que siento mucho por la falta que me hara, aunque por mi parte no aura descuydo en aclarar el negocio el que trata … Plega a Dios tenga buen suceso, que pues se le emprenda se puede esperar que tendra buen fin, y hasta agora el es seruido de ayudar con el tienpo.
 
 *(“… it has pleased God that he died yesterday, almost suddenly, the man who warned me of this and of other very important matters; I feel it much for the want he will be to me, though on my side there will be no neglect …”)*. Word-by-word check: [`resultados/prueba_apartada_palabras.tsv`](resultados/prueba_apartada_palabras.tsv).
 
-## A taste of the working letters (raw reading, not yet edited)
+## Context
 
-- 15 Jan 1579: “… por las demostraciones que aquí se ven, que son bastantísimas para dar harta sospecha … porque yo no duermo en este particular, que me a costado harto trabajo.”
-- 11 Feb 1579: “… dado orden con gran secreto que de ninguna manera dexen sacar del reyno … castigando a los que las lleuan y prendiendo a los yngleses que pasaren … por no tener cifra no se lo digo …”
-- The clear parts of the same letters speak of *Mons. de Simier* and the coming of the Duke of Alençon to England (1579).
-- Raw reading of all working lines: [`resultados/lectura_entrenamiento_v1.txt`](resultados/lectura_entrenamiento_v1.txt).
+- **Alonso de Curiel** carried the king's money and messages from Calais to Gravelines, the Flemish coastal town that had just come back to Philip II with its governor, La Motte. See the two studies of the same volume: [carta-curiel-1578](https://github.com/coforfe/carta-curiel-1578) and [cartas-mendoza-1578](https://github.com/coforfe/cartas-mendoza-1578). In the latter, Mendoza's cipher of signs already speaks of saltpetre and of captain Moffet (*Mufete*) taking English soldiers over.
+- **Casimiro** is, we infer, John Casimir of the Palatinate, who was in England in January and February 1579. **Fresingas** is, we infer, Flushing (Vlissingen).
+- The clear parts of these letters speak of *Mons. de Simier* and the coming of the Duke of Alençon to England (1579).
+- Raw reading of the working lines with table v1, before copy v2: [`resultados/lectura_entrenamiento_v1.txt`](resultados/lectura_entrenamiento_v1.txt).
 
 ## How it was done and tested
 
@@ -60,11 +97,10 @@ Vowels and **s** have one digit each, with marked variants; the consonants are t
 
 ## What is checked, inferred and not verified
 
-- **Checked:** the copy against the images; the key on the held-out letter; the controls above.
-- **Inferred:** that the “2 with a loop” and the “z with a tail” are variants of *a*, and that *26* is *z* (from *hazer*; in the held-out letter one *26* stands for *a*, in *falta*). In copy A of the working letters, “2 with a loop” was copied as *26*; from the held-out letter on they are kept apart.
-- **Doubtful:** after a crossed 8 there is often an extra *i* (*sie* for *se*, *siento* as *siiento*); the crossed 8 may carry a flourish that was copied as a 6. To be checked on the images.
-- **NOT VERIFIED:** who Alonso de Curiel was (a royal official in the Low Countries, according to secondary notes we have not checked); who died “ayer” in the held-out letter.
-- Still to do: a blind copy B, an edited and translated reading of all the letters.
+- **Checked:** the copy against the images (copy v2 and its reasons); the key on the held-out letter; the controls above; that the reading of the six letters comes from the signs (two programs).
+- **Inferred:** that the “2 with a loop” and the “z with a tail” are variants of *a*; that *26* is *z* in the six words listed above; that the 8 with a flag is *s*; who *Casimiro*, *Fresingas* and *Mufete* are.
+- **NOT VERIFIED:** the meaning of the clear abbreviations (*Gu.*, *Ga.*, *Co.*, *fo.*, *Na.*, *ra*, *Ci.*); who died “ayer” in the held-out letter.
+- Still to do: copy image 185 again from the image; a blind copy B.
 
 ## Licence
 

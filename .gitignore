@@ -11,6 +11,7 @@
 !transcripcion/
 !transcripcion/*.txt
 !transcripcion/*.md
+!transcripcion/*.tsv
 !resultados/
 !resultados/*
 !datos/
