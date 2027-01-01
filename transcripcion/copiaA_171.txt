@@ -1,0 +1,5 @@
+# Imagen 171, izquierda, arriba (vuelta del f. 164): sigue la carta del 11-2-1579
+# Copia A por la forma, 1-1-2027. Visor BNE, página 171. Notación en signos.md.
+L1 126 3= 22 12 23 7x. [qu] 1778. 233 19 6 Z 19 7x 169 9o 63 22Z
+L2 22 13 66 13 7x 236 3= 19 20 7x 3 19 3= 17 7x   # «''» encima del último 17; rayas de relleno al final
+# Sigue en claro: «La venida de Mons de Alanzon en este Reyno ...»

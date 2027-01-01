@@ -1,0 +1,17 @@
+# Lista blanca: solo va a git lo que se nombra aquí
+*
+!.gitignore
+!README.md
+!README.es.md
+!LICENSE
+!LICENSE-DATA
+!analisis/
+!analisis/*.py
+!analisis/*.c
+!transcripcion/
+!transcripcion/*.txt
+!transcripcion/*.md
+!resultados/
+!resultados/*
+!datos/
+!datos/PROCEDENCIA.md
