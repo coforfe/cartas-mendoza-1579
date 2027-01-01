@@ -1,9 +1,9 @@
-"""Comprueba renglón a renglón que la lectura por palabras (transcripcion/lectura_v2.txt) dice lo mismo que los signos
-de la copia v2 (transcripcion/copia_v2.txt) leídos con la tabla v2, y cuenta las palabras en cifra, enteras y con hueco.
+"""Comprueba renglón a renglón que la lectura por palabras (transcripcion/lectura_v3.txt) dice lo mismo que los signos
+de la copia v3 (transcripcion/copia_v3.txt) leídos con la tabla v2, y cuenta las palabras en cifra, enteras y con hueco.
 Modelo: el comprobar_lectura.py de la carta de Curiel de 1578.
 
-Uso: python3 -I analisis/comprobar_lectura.py . [v2|v3]     Escribe resultados/recuento_lectura_<versión>.txt
-(sin versión, v2; con v3 lee copia_v3.txt y lectura_v3.txt).
+Uso: python3 -I analisis/comprobar_lectura.py . [v3|v2]     Escribe resultados/recuento_lectura_<versión>.txt
+(sin versión, v3, la vigente: 491 de 611 palabras enteras; con v2 repite la v2: 477).
 
 Reglas de la comparación:
 - de la lectura se quitan {…} (palabra entendida), (…) (letras suplidas), * (hueco), los corchetes, la puntuación y los acentos;
@@ -18,7 +18,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from tabla_v2 import lee, tokens, renglones
 
 raiz = Path(sys.argv[1] if len(sys.argv) > 1 else '.')
-V = sys.argv[2] if len(sys.argv) > 2 else 'v2'
+V = sys.argv[2] if len(sys.argv) > 2 else 'v3'
 T = raiz / 'transcripcion'
 copia = renglones(T / f'copia_{V}.txt')
 lect = renglones(T / f'lectura_{V}.txt')
