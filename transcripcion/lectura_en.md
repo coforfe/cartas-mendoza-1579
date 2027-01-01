@@ -1,6 +1,6 @@
 # English translation of the parts in cipher (Mendoza's numbers cipher, BNE MSS/7549)
 
-Translated from the continuous Spanish reading ([`lectura_seguida_v2.md`](lectura_seguida_v2.md)). *Italics*: in clear in the original. […]: signs that do not yet give a sure word. (?): doubtful sense.
+Translated from the continuous Spanish reading ([`lectura_seguida_v3.md`](lectura_seguida_v3.md); the earlier [`lectura_seguida_v2.md`](lectura_seguida_v2.md) is kept). *Italics*: in clear in the original. […]: signs that do not yet give a sure word. (?): doubtful sense.
 Clear abbreviations left as they are: *Gu.*, *Ga.*, *Co.*, *fo.*, *Na.*, *na.*, *ra*, *Ci.* Their meaning is not settled (see the README).
 
 ## 1. 27 May 1578 (image 92)
@@ -21,9 +21,9 @@ In other letters I have reported what Casimir has done here, which has not been 
 
 ## 5. 31 March 1579 (images 184 and 185)
 
-I have been told that *Gu.*, and with good reason, has taken the company of English away from Moffet. If they are to be given a captain of the same nation, Your Worship should tell him that […] to some other […] he would send here a […] here […] and for the service he has done to *na.* […] he could go on with safety […] that in my opinion, as things [stand] here, it would be [better] that it should not be with a particular company […] that the nation […] to divide the English, who can be of service for […]. Do not fail to ask him again very earnestly on my behalf […], this being a very convenient thing because of some talks that are going on here; and […] Your Worship, at the first opportunity you write to *uo?*, not to forget […] the care that has been and is taken here to report what has occurred in the service of *na.*, for, in sending the dispatches […] necessary […] this diligence.
+I have been told that *Gu.*, and with good reason, has taken the company of English away from Moffet. If they are to be given a captain of the same nation, Your Worship should tell him that […] to some other […] he would send here a […] here […] and for the service he has done to *na.* […] one could go on with safety […] that in my opinion, as things [stand] here, it would be [better] that it should not be with a particular company […] that the nation […] to divide the English, who can be of service for […]. Do not fail to ask him again very earnestly on my behalf […], this being a very convenient thing because of some talks that are going on here; and […] Your Worship, at the first opportunity you write to *uo?*, not to forget […] the care that has been and is taken here to inform him of what has occurred in the service of *na.*, for, in sending the dispatches to different [places] […] necessary […] this diligence.
 
-The copy of this page is the weakest: the hand is fast and copy A often confuses the 8 with a z on top (*e*) and the plain 8 (*s*). Only the first two lines were checked again on the image.
+The copy of this page is the weakest: the hand is fast and copy A often confuses the 8 with a z on top (*e*) and the plain 8 (*s*). On 1 January 2027 the lines with gaps were checked again on the image (copy v3, [`cambios_v3.tsv`](cambios_v3.tsv)): 13 signs changed and 14 more words came out whole.
 
 ## 6. 26 February 1579 (image 176, the held-out letter)
 

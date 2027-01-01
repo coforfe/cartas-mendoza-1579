@@ -3,7 +3,7 @@
 **English** · [Español](README.es.md)
 
 > **Status: read.** The key was rebuilt from the cipher alone and then tested on a whole letter set aside before any key was sought. With the key as it stood, **74 of the 84 words (88 %)** of that letter come out as Spanish words of the period with at most one doubtful number, and 63 (75 %) with none. None of 1,000 shuffles of its numbers gets close.
-> **All six letters** are now read word by word, in Spanish and English: **477 of the 611 words in cipher (78.1 %) come out whole**; the other 134 have at least one supplied, corrected or doubtful letter. A program checks that the reading comes from the signs. **We have found no earlier reading of these ciphers.**
+> **All six letters** are now read word by word, in Spanish and English: **491 of the 611 words in cipher (80.4 %) come out whole**; the other 120 have at least one supplied, corrected or doubtful letter. A program checks that the reading comes from the signs. **We have found no earlier reading of these ciphers.**
 
 This is a historical and linguistic study. “Cipher”, “key” and “decipher” refer only to these letters, almost 450 years old.
 
@@ -14,21 +14,21 @@ This is a historical and linguistic study. “Cipher”, “key” and “deciph
 
 | Image | Date | Lines in cipher | Use |
 |:-:|:-:|:-:|:--|
-| [92]() | 27 May 1578 | 10 | working part |
-| [160]() | 15 Jan 1579 | 9 | working part |
-| [170]() and [171]() | 11 Feb 1579 | 18 + 2 | working part |
-| [174]() and [175]() | 23 Feb 1579 | 4 + 16 | working part |
-| [**176**]() | **26 Feb 1579** | **14** | **held-out letter** |
-| [184]() and [185]() | 31 Mar 1579 | 2 + 29 | working part |
+| [92](https://bnedigital.bne.es/bd/es/viewer?id=e4a3e6d1-b6aa-4316-a9c3-5e01ceeb2870&page=92) | 27 May 1578 | 10 | working part |
+| [160](https://bnedigital.bne.es/bd/es/viewer?id=e4a3e6d1-b6aa-4316-a9c3-5e01ceeb2870&page=160) | 15 Jan 1579 | 9 | working part |
+| [170](https://bnedigital.bne.es/bd/es/viewer?id=e4a3e6d1-b6aa-4316-a9c3-5e01ceeb2870&page=170) and [171](https://bnedigital.bne.es/bd/es/viewer?id=e4a3e6d1-b6aa-4316-a9c3-5e01ceeb2870&page=171) | 11 Feb 1579 | 18 + 2 | working part |
+| [174](https://bnedigital.bne.es/bd/es/viewer?id=e4a3e6d1-b6aa-4316-a9c3-5e01ceeb2870&page=174) and [175](https://bnedigital.bne.es/bd/es/viewer?id=e4a3e6d1-b6aa-4316-a9c3-5e01ceeb2870&page=175) | 23 Feb 1579 | 4 + 16 | working part |
+| [**176**](https://bnedigital.bne.es/bd/es/viewer?id=e4a3e6d1-b6aa-4316-a9c3-5e01ceeb2870&page=176) | **26 Feb 1579** | **14** | **held-out letter** |
+| [184](https://bnedigital.bne.es/bd/es/viewer?id=e4a3e6d1-b6aa-4316-a9c3-5e01ceeb2870&page=184) and [185](https://bnedigital.bne.es/bd/es/viewer?id=e4a3e6d1-b6aa-4316-a9c3-5e01ceeb2870&page=185) | 31 Mar 1579 | 2 + 29 | working part |
 
 - The same volume holds two other ciphers (Mendoza's cipher of signs and Don Juan of Austria's). They are studied elsewhere and are not copied here.
 - *CODOIN* 51 printed these letters but left the cipher blank. A note in Cyphersolver (`research/hunt_2026-12-22/print/README.md`) says the originals had not been located. MSS/7549 is not in Cyphersolver's catalogue (checked on 1 January 2027).
 
-## Reading of the six letters (copy v2, table v2)
+## Reading of the six letters (copy v3, table v2)
 
-- Word-by-word reading, line by line: [`transcripcion/lectura_v2.txt`](transcripcion/lectura_v2.txt). Continuous reading in Spanish: [`transcripcion/lectura_seguida_v2.md`](transcripcion/lectura_seguida_v2.md). English translation: [`transcripcion/lectura_en.md`](transcripcion/lectura_en.md).
+- Word-by-word reading, line by line: [`transcripcion/lectura_v3.txt`](transcripcion/lectura_v3.txt). Continuous reading in Spanish: [`transcripcion/lectura_seguida_v3.md`](transcripcion/lectura_seguida_v3.md). The v2 files are kept: [`lectura_v2.txt`](transcripcion/lectura_v2.txt), [`lectura_seguida_v2.md`](transcripcion/lectura_seguida_v2.md). English translation: [`transcripcion/lectura_en.md`](transcripcion/lectura_en.md).
 - Rule: any letter supplied, corrected or doubtful makes its word a **gap** (marked `*`). Words written wholly in clear (*que*, *Gu.*, *V.m.* …) are not counted: 78 of them.
-- [`analisis/comprobar_lectura.py`](analisis/comprobar_lectura.py) checks, line by line, that the reading gives the same letters as the signs of copy v2 read with table v2 (0 lines differ), and counts the words: [`resultados/recuento_lectura_v2.txt`](resultados/recuento_lectura_v2.txt). [`analisis/comprobar_seguida.py`](analisis/comprobar_seguida.py) checks that the continuous reading says, letter by letter, the same as the word reading (2,487 letters, equal).
+- [`analisis/comprobar_lectura.py`](analisis/comprobar_lectura.py) checks, line by line, that the reading gives the same letters as the signs of copy v3 read with table v2 (0 lines differ), and counts the words: [`resultados/recuento_lectura_v3.txt`](resultados/recuento_lectura_v3.txt). With `v3` as second argument they read v3; without it they repeat v2 (477 whole words). [`analisis/comprobar_seguida.py`](analisis/comprobar_seguida.py) checks that the continuous reading says, letter by letter, the same as the word reading (2,490 letters, equal).
 
 | Letter | Words in cipher | Whole | With a gap | Whole (%) |
 |:--|:-:|:-:|:-:|:-:|
@@ -36,12 +36,12 @@ This is a historical and linguistic study. “Cipher”, “key” and “deciph
 | 15 Jan 1579 (image 160) | 53 | 53 | 0 | 100.0 |
 | 11 Feb 1579 (images 170-171) | 129 | 118 | 11 | 91.5 |
 | 23 Feb 1579 (images 174-175) | 113 | 86 | 27 | 76.1 |
-| 31 Mar 1579 (images 184-185) | 173 | 102 | 71 | 59.0 |
+| 31 Mar 1579 (images 184-185) | 173 | 116 | 57 | 67.1 |
 | 26 Feb 1579 (image 176, held out) | 83 | 65 | 18 | 78.3 |
-| **Total** | **611** | **477** | **134** | **78.1** |
+| **Total** | **611** | **491** | **120** | **80.4** |
 
-- The held-out letter gives 78.3 % here and 88.1 % in the test below because the rules differ: the test allowed one doubtful number per word; here any corrected letter makes a gap, and its copy is copy v2.
-- Image 185 is the weak page: the hand is fast and copy A often mixes up the 8 with a z on top (*e*) and the plain 8 (*s*). Only its first two lines were checked again on the image. How its unread letters are cut into words is our estimate, so its count of words is approximate.
+- The held-out letter gives 78.3 % here and 88.1 % in the test below because the rules differ: the test allowed one doubtful number per word; here any corrected letter makes a gap, and its copy is copy v2 (the same in v3).
+- Image 185 is the weak page: the hand is fast and copy A often mixes up the 8 with a z on top (*e*) and the plain 8 (*s*). On 1 January 2027 its lines with gaps, and the two of image 184, were checked again on the image, sign by sign (copy v3): 13 signs change in 11 lines, each with its reason in [`transcripcion/cambios_v3.tsv`](transcripcion/cambios_v3.tsv), and 14 more words come out whole (from 102 to 116). Only what is seen on the paper is corrected: *eeta* (one would expect *esta*) and *ee-criuiere*, for example, keep their gap, because the 8 with a z on top (*e*) is what is seen there. How its unread letters are cut into words is our estimate, so its count of words is approximate.
 
 A few passages (spelling of the time):
 
@@ -50,7 +50,7 @@ A few passages (spelling of the time):
 - 23 Feb 1579: «En otras he avisado lo que Casimiro a hecho aquí, que no a sido cosa de ymportancia, ni cantidad la del dinero que llevava, por ser solo el de los presentes que le an hecho …»
 - 31 Mar 1579: «Han me dicho que Gu., y con mucha razón, a quitado la conpañía de yngleses a Mufete.»
 
-## The key (table v1, and what table v2 adds)
+## The key and the cipher system
 
 Vowels and **s** have one digit each, with marked variants; the consonants are the numbers **11 to 26 in alphabetical order**.
 
@@ -71,6 +71,8 @@ Vowels and **s** have one digit each, with marked variants; the consonants are t
 - The clear syllables are abbreviations whose meaning is not settled: *Gu.* (perhaps the governor of Gravelines; NOT VERIFIED), *Ga.*, *Co.*, *fo.*, *Na.*, *na.*, *ra*, *Ci.* V.m. (*Vuestra merced*) is also written in cipher, as 9 18.
 
 **Copy v2** ([`transcripcion/copia_v2.txt`](transcripcion/copia_v2.txt)) is made by [`analisis/hacer_copia_v2.py`](analisis/hacer_copia_v2.py) from copy A. 63 lines change, each with its reason in [`transcripcion/cambios_v2.tsv`](transcripcion/cambios_v2.tsv). Copy A and the frozen copy of the held-out letter are not touched. Lines not checked again only get the rule “`86` written together is `8c`”, marked as such.
+
+**Copy v3** ([`transcripcion/copia_v3.txt`](transcripcion/copia_v3.txt)) is made by [`analisis/hacer_copia_v3.py`](analisis/hacer_copia_v3.py) from copy v2, which is not changed: only the signs of images 184-185 checked again on the image change (13 signs in 11 lines; reasons in [`transcripcion/cambios_v3.tsv`](transcripcion/cambios_v3.tsv)).
 
 ## The held-out letter (26 February 1579), read with the key as it stood
 
@@ -97,10 +99,10 @@ Vowels and **s** have one digit each, with marked variants; the consonants are t
 
 ## What is checked, inferred and not verified
 
-- **Checked:** the copy against the images (copy v2 and its reasons); the key on the held-out letter; the controls above; that the reading of the six letters comes from the signs (two programs).
+- **Checked:** the copy against the images (copies v2 and v3 and their reasons); the key on the held-out letter; the controls above; that the reading of the six letters comes from the signs (two programs).
 - **Inferred:** that the “2 with a loop” and the “z with a tail” are variants of *a*; that *26* is *z* in the six words listed above; that the 8 with a flag is *s*; who *Casimiro*, *Fresingas* and *Mufete* are.
 - **NOT VERIFIED:** the meaning of the clear abbreviations (*Gu.*, *Ga.*, *Co.*, *fo.*, *Na.*, *ra*, *Ci.*); who died “ayer” in the held-out letter.
-- Still to do: copy image 185 again from the image; a blind copy B.
+- Still to do: check again on the image the lines with gaps of images 174-175; a blind copy B.
 
 ## Licence
 

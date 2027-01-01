@@ -3,7 +3,7 @@
 [English](README.md) · **Español**
 
 > **Estado: leída.** La tabla se ha rehecho solo con la cifra y se ha probado en una carta entera apartada antes de buscar ninguna tabla. Con la tabla tal cual, **74 de las 84 palabras (88 %)** de esa carta salen como palabras castellanas de la época con un número dudoso como mucho, y 63 (75 %) sin ninguno. Ninguna de 1.000 barajadas de sus números se acerca.
-> **Las seis cartas** están ya leídas palabra por palabra, en español y en inglés: **477 de las 611 palabras en cifra (78,1 %) salen enteras**; las otras 134 tienen alguna letra suplida, corregida o dudosa. Un programa comprueba que la lectura sale de los signos. **No hemos encontrado ninguna lectura anterior de estas cifras.**
+> **Las seis cartas** están ya leídas palabra por palabra, en español y en inglés: **491 de las 611 palabras en cifra (80,4 %) salen enteras**; las otras 120 tienen alguna letra suplida, corregida o dudosa. Un programa comprueba que la lectura sale de los signos. **No hemos encontrado ninguna lectura anterior de estas cifras.**
 
 Es un estudio histórico y lingüístico. «Cifra», «clave» y «descifrar» se refieren solo a estas cartas, de hace casi 450 años.
 
@@ -14,21 +14,21 @@ Es un estudio histórico y lingüístico. «Cifra», «clave» y «descifrar» s
 
 | Imagen | Fecha | Renglones en cifra | Uso |
 |:-:|:-:|:-:|:--|
-| [92]() | 27-5-1578 | 10 | trabajo |
-| [160]() | 15-1-1579 | 9 | trabajo |
-| [170]() y [171]() | 11-2-1579 | 18 + 2 | trabajo |
-| [174]() y [175]() | 23-2-1579 | 4 + 16 | trabajo |
-| [**176**]() | **26-2-1579** | **14** | **carta apartada** |
-| [184]() y [185]() | 31-3-1579 | 2 + 29 | trabajo |
+| [92](https://bnedigital.bne.es/bd/es/viewer?id=e4a3e6d1-b6aa-4316-a9c3-5e01ceeb2870&page=92) | 27-5-1578 | 10 | trabajo |
+| [160](https://bnedigital.bne.es/bd/es/viewer?id=e4a3e6d1-b6aa-4316-a9c3-5e01ceeb2870&page=160) | 15-1-1579 | 9 | trabajo |
+| [170](https://bnedigital.bne.es/bd/es/viewer?id=e4a3e6d1-b6aa-4316-a9c3-5e01ceeb2870&page=170) y [171](https://bnedigital.bne.es/bd/es/viewer?id=e4a3e6d1-b6aa-4316-a9c3-5e01ceeb2870&page=171) | 11-2-1579 | 18 + 2 | trabajo |
+| [174](https://bnedigital.bne.es/bd/es/viewer?id=e4a3e6d1-b6aa-4316-a9c3-5e01ceeb2870&page=174) y [175](https://bnedigital.bne.es/bd/es/viewer?id=e4a3e6d1-b6aa-4316-a9c3-5e01ceeb2870&page=175) | 23-2-1579 | 4 + 16 | trabajo |
+| [**176**](https://bnedigital.bne.es/bd/es/viewer?id=e4a3e6d1-b6aa-4316-a9c3-5e01ceeb2870&page=176) | **26-2-1579** | **14** | **carta apartada** |
+| [184](https://bnedigital.bne.es/bd/es/viewer?id=e4a3e6d1-b6aa-4316-a9c3-5e01ceeb2870&page=184) y [185](https://bnedigital.bne.es/bd/es/viewer?id=e4a3e6d1-b6aa-4316-a9c3-5e01ceeb2870&page=185) | 31-3-1579 | 2 + 29 | trabajo |
 
 - El mismo tomo tiene otras dos cifras (la de signos de Mendoza y la de don Juan de Austria). Se estudian aparte y aquí no se copian.
 - La *CODOIN* 51 imprimió estas cartas dejando la cifra en blanco. Una nota de Cyphersolver (`research/hunt_2026-12-22/print/README.md`) dice que no se habían localizado los originales. MSS/7549 no está en el catálogo de Cyphersolver (comprobado el 1-1-2027).
 
-## Lectura de las seis cartas (copia v2, tabla v2)
+## Lectura de las seis cartas (copia v3, tabla v2)
 
-- Lectura por palabras, renglón a renglón: [`transcripcion/lectura_v2.txt`](transcripcion/lectura_v2.txt). Lectura seguida en español: [`transcripcion/lectura_seguida_v2.md`](transcripcion/lectura_seguida_v2.md). Traducción inglesa: [`transcripcion/lectura_en.md`](transcripcion/lectura_en.md).
+- Lectura por palabras, renglón a renglón: [`transcripcion/lectura_v3.txt`](transcripcion/lectura_v3.txt). Lectura seguida en español: [`transcripcion/lectura_seguida_v3.md`](transcripcion/lectura_seguida_v3.md). Las de la v2 se conservan: [`lectura_v2.txt`](transcripcion/lectura_v2.txt), [`lectura_seguida_v2.md`](transcripcion/lectura_seguida_v2.md). Traducción inglesa: [`transcripcion/lectura_en.md`](transcripcion/lectura_en.md).
 - Regla: toda letra suplida, corregida o dudosa hace **hueco** en su palabra (marca `*`). Las palabras que van enteras en claro (*que*, *Gu.*, *V.m.* …) no se cuentan: son 78.
-- [`analisis/comprobar_lectura.py`](analisis/comprobar_lectura.py) comprueba, renglón a renglón, que la lectura da las mismas letras que los signos de la copia v2 leídos con la tabla v2 (0 renglones distintos), y cuenta las palabras: [`resultados/recuento_lectura_v2.txt`](resultados/recuento_lectura_v2.txt). [`analisis/comprobar_seguida.py`](analisis/comprobar_seguida.py) comprueba que la lectura seguida dice, letra por letra, lo mismo que la lectura por palabras (2.487 letras, iguales).
+- [`analisis/comprobar_lectura.py`](analisis/comprobar_lectura.py) comprueba, renglón a renglón, que la lectura da las mismas letras que los signos de la copia v3 leídos con la tabla v2 (0 renglones distintos), y cuenta las palabras: [`resultados/recuento_lectura_v3.txt`](resultados/recuento_lectura_v3.txt). Con `v3` como segundo argumento leen la v3; sin él repiten la v2 (477 palabras enteras). [`analisis/comprobar_seguida.py`](analisis/comprobar_seguida.py) comprueba que la lectura seguida dice, letra por letra, lo mismo que la lectura por palabras (2.490 letras, iguales).
 
 | Carta | Palabras en cifra | Enteras | Con hueco | Enteras (%) |
 |:--|:-:|:-:|:-:|:-:|
@@ -36,12 +36,12 @@ Es un estudio histórico y lingüístico. «Cifra», «clave» y «descifrar» s
 | 15-1-1579 (imagen 160) | 53 | 53 | 0 | 100,0 |
 | 11-2-1579 (imágenes 170-171) | 129 | 118 | 11 | 91,5 |
 | 23-2-1579 (imágenes 174-175) | 113 | 86 | 27 | 76,1 |
-| 31-3-1579 (imágenes 184-185) | 173 | 102 | 71 | 59,0 |
+| 31-3-1579 (imágenes 184-185) | 173 | 116 | 57 | 67,1 |
 | 26-2-1579 (imagen 176, apartada) | 83 | 65 | 18 | 78,3 |
-| **Total** | **611** | **477** | **134** | **78,1** |
+| **Total** | **611** | **491** | **120** | **80,4** |
 
-- La carta apartada da aquí el 78,3 % y en la prueba de abajo el 88,1 % porque las reglas son distintas: la prueba admitía un número dudoso por palabra; aquí cualquier letra corregida hace hueco, y su copia es la v2.
-- La imagen 185 es la página floja: la letra es rápida y la copia A confunde a menudo el 8 con trazo de z (*e*) y el 8 solo (*s*). Solo sus dos primeros renglones se han vuelto a mirar en la imagen. Cómo se parten en palabras sus letras sin leer es estimación nuestra; su número de palabras es aproximado.
+- La carta apartada da aquí el 78,3 % y en la prueba de abajo el 88,1 % porque las reglas son distintas: la prueba admitía un número dudoso por palabra; aquí cualquier letra corregida hace hueco, y su copia es la v2 (igual en la v3).
+- La imagen 185 es la página floja: la letra es rápida y la copia A confunde a menudo el 8 con trazo de z (*e*) y el 8 solo (*s*). El 1-1-2027 se volvieron a mirar en la imagen, signo a signo, sus renglones con hueco y los dos de la 184 (copia v3): cambian 13 signos en 11 renglones, cada uno con su motivo en [`transcripcion/cambios_v3.tsv`](transcripcion/cambios_v3.tsv), y salen enteras 14 palabras más (de 102 a 116). Solo se corrige lo que se ve en el papel: siguen con hueco, por ejemplo, *eeta* (se esperaría *esta*) y *ee-criuiere*, porque allí se ve la ȣ (*e*). Cómo se parten en palabras sus letras sin leer es estimación nuestra; su número de palabras es aproximado.
 
 Algunos pasajes (ortografía de la época):
 
@@ -50,7 +50,7 @@ Algunos pasajes (ortografía de la época):
 - 23-2-1579: «En otras he avisado lo que Casimiro a hecho aquí, que no a sido cosa de ymportancia, ni cantidad la del dinero que llevava, por ser solo el de los presentes que le an hecho …»
 - 31-3-1579: «Han me dicho que Gu., y con mucha razón, a quitado la conpañía de yngleses a Mufete.»
 
-## La tabla (v1, y lo que añade la v2)
+## La clave y el sistema de cifrado
 
 Las vocales y la **s** llevan una cifra cada una, con variantes marcadas; las consonantes son los números **del 11 al 26 por orden alfabético**.
 
@@ -71,6 +71,8 @@ Las vocales y la **s** llevan una cifra cada una, con variantes marcadas; las co
 - Las sílabas en claro son abreviaturas de significado no resuelto: *Gu.* (quizá el gobernador de Gravelinas; NO VERIFICADO), *Ga.*, *Co.*, *fo.*, *Na.*, *na.*, *ra*, *Ci.* V.m. (*vuestra merced*) también va en cifra, como 9 18.
 
 **La copia v2** ([`transcripcion/copia_v2.txt`](transcripcion/copia_v2.txt)) la hace [`analisis/hacer_copia_v2.py`](analisis/hacer_copia_v2.py) a partir de la copia A. Cambian 63 renglones, cada uno con su motivo en [`transcripcion/cambios_v2.tsv`](transcripcion/cambios_v2.tsv). La copia A y la copia congelada de la carta apartada no se tocan. En los renglones que no se han vuelto a mirar solo se aplica la regla «`86` junto es `8c`», y se dice.
+
+**La copia v3** ([`transcripcion/copia_v3.txt`](transcripcion/copia_v3.txt)) la hace [`analisis/hacer_copia_v3.py`](analisis/hacer_copia_v3.py) a partir de la v2, que no cambia: solo cambian los signos de 184-185 vueltos a mirar en la imagen (13 signos en 11 renglones; motivos en [`transcripcion/cambios_v3.tsv`](transcripcion/cambios_v3.tsv)).
 
 ## La carta apartada (26-2-1579), leída con la tabla tal cual
 
@@ -97,10 +99,10 @@ Comprobación palabra a palabra: [`resultados/prueba_apartada_palabras.tsv`](res
 
 ## Comprobado, inferido y NO VERIFICADO
 
-- **Comprobado:** la copia frente a las imágenes (copia v2 y sus motivos); la tabla en la carta apartada; los controles de arriba; que la lectura de las seis cartas sale de los signos (dos programas).
+- **Comprobado:** la copia frente a las imágenes (copias v2 y v3 y sus motivos); la tabla en la carta apartada; los controles de arriba; que la lectura de las seis cartas sale de los signos (dos programas).
 - **Inferido:** que el «2 con lazo» y la «z con cola» son variantes de la *a*; que el *26* es *z* en las seis palabras de arriba; que el 8 con rabo es *s*; quiénes son *Casimiro*, *Fresingas* y *Mufete*.
 - **NO VERIFICADO:** el significado de las abreviaturas en claro (*Gu.*, *Ga.*, *Co.*, *fo.*, *Na.*, *ra*, *Ci.*); quién murió «ayer» en la carta apartada.
-- Queda por hacer: volver a copiar la imagen 185 desde la imagen; una copia B a ciegas.
+- Queda por hacer: volver a mirar en la imagen los renglones con hueco de 174-175; una copia B a ciegas.
 
 ## Licencia
 

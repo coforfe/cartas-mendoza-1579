@@ -2,7 +2,8 @@
 de la copia v2 (transcripcion/copia_v2.txt) leídos con la tabla v2, y cuenta las palabras en cifra, enteras y con hueco.
 Modelo: el comprobar_lectura.py de la carta de Curiel de 1578.
 
-Uso: python3 -I analisis/comprobar_lectura.py .     Escribe resultados/recuento_lectura_v2.txt
+Uso: python3 -I analisis/comprobar_lectura.py . [v2|v3]     Escribe resultados/recuento_lectura_<versión>.txt
+(sin versión, v2; con v3 lee copia_v3.txt y lectura_v3.txt).
 
 Reglas de la comparación:
 - de la lectura se quitan {…} (palabra entendida), (…) (letras suplidas), * (hueco), los corchetes, la puntuación y los acentos;
@@ -17,9 +18,10 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from tabla_v2 import lee, tokens, renglones
 
 raiz = Path(sys.argv[1] if len(sys.argv) > 1 else '.')
+V = sys.argv[2] if len(sys.argv) > 2 else 'v2'
 T = raiz / 'transcripcion'
-copia = renglones(T / 'copia_v2.txt')
-lect = renglones(T / 'lectura_v2.txt')
+copia = renglones(T / f'copia_{V}.txt')
+lect = renglones(T / f'lectura_{V}.txt')
 CARTA = OrderedDict([('092', '27-5-1578 (imagen 92)'), ('160', '15-1-1579 (imagen 160)'), ('170', '11-2-1579 (imágenes 170-171)'),
                      ('174', '23-2-1579 (imágenes 174-175)'), ('184', '31-3-1579 (imágenes 184-185)'), ('176', '26-2-1579 (imagen 176, la apartada)')])
 DE = {'092': '092', '160': '160', '170': '170', '171': '170', '174': '174', '175': '174', '184': '184', '185': '184', '176': '176'}
@@ -82,5 +84,5 @@ sal.append('Palabras con z (todas salen del 26, que también vale a): ' + ' '.jo
 sal.append('Grupos partidos a mano con «|»: ' + ' '.join(f'{n}:{t}' for n in copia for t in tokens(copia[n]) if '|' in t))
 sal.append('')
 sal.append('Con hueco: ' + ' '.join(huecos))
-(raiz / 'resultados' / 'recuento_lectura_v2.txt').write_text('\n'.join(sal) + '\n', encoding='utf-8')
+(raiz / 'resultados' / f'recuento_lectura_{V}.txt').write_text('\n'.join(sal) + '\n', encoding='utf-8')
 print('\n'.join(sal))
