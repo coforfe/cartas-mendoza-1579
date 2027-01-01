@@ -1,12 +1,12 @@
 """Lee la copia A y devuelve, por renglón, la lista de grupos (cadenas de signos).
 
 Un grupo es lo que va junto en el original, sin hueco. Cada signo es una cifra
-0-9 o una marca: 8=, 7=, 7x, 3=, Z, 6o, 9o. Lo que va entre corchetes es texto
+0-9 o una marca: 8=, 8-, 7=, 7x, 3=, 2e, Z, 6o, 9o. Lo que va entre corchetes es texto
 en claro y se devuelve como ['[qu]'].
 """
 import re, sys, pathlib
 
-SIGNO = re.compile(r'8=|7=|7x|3=|6o|9o|Z|[0-9]|_')
+SIGNO = re.compile(r'8=|8-|7=|7x|3=|6o|9o|2e|Z|[0-9]|_')
 
 def signos(grupo):
     g = grupo.replace('?', '')

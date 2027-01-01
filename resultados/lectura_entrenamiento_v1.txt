@@ -59,7 +59,7 @@
 175  L16  asetos
 184   L1  hanmedichoQUEGUycanmucharaao
 184   L2  naqaiatadolaconpaniiadeyn?
-185   L1  gleeesiamufetesihouiierededa
+185   L1  glesesiamufetesihouiierededa
 185   L2  lescapitandelameemanacionu
 185   L3  mledigaQUEnaeedandoprendado
 185   L4  aodroalgonoaaleenbiaria?_

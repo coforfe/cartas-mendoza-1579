@@ -4,7 +4,7 @@
 # «ɥ» (4 en forma de u con rabo) se copia 4; «ʓ» con lazo por debajo se copia Z.
 # Lo cortado en el lomo, con «_». La línea larga que tacha el L1 es un trazo del otro lado.
 # Izquierda (f. 178v)
-L1 15 17 3= 8= 3 86 26 189 14 3 23 3= 86 16 7 9o 66 8= 22 3 13 3= 13 Z?
+L1 15 17 3= 8- 3 86 26 189 14 3 23 3= 86 16 7 9o 66 8= 22 3 13 3= 13 Z? # 8- (antes 8=): corregido tras volver a mirar la imagen el 1-1-2027; es un 8 atravesado por una raya
 L2 17 3= 8 12 26 206 23 4 19 13 3 172 18 3= 8= 18 26 19 26 12 6o 7x 199   # «''» encima del primer 17
 L3 . 18 173 136 152 [qu] 192 3= 8= 13 26 19 13 7x 2022 319 13 26 13 7x
 L4 26 7x 13 227 26 17 157 19 7x 4 Z 173 8= 19 11 6o 2 226 4 1_
