@@ -1,0 +1,19 @@
+# Imagen 176, derecha (f. 170): Mendoza a Curiel, Londres, 26-2-1579. PARTE APARTADA.
+# Copiada el 1-1-2027 después de cerrar la tabla v1 (commits add5ff3 y 7b06fc7), por la forma, con las reglas de signos.md.
+# Aquí ya se separan `2e` (2 con lazo, «ze») y `26` (26 con el 6 alto), y `8=` (ȣ) de `8-` (8 atravesado).
+# Antes de la cifra, en claro: «... dupp.do no va. que en g.do»
+L1 Z 17 20 2e 22 23 6 129 172. 22 13 3= 19 12 9o
+L2 19 Z 13 7x 13 3= 20 Z 8=? 12 Z 8- 6 7x 19 7 8- 6 3 16 Z 207 136 13 Z 8 Z
+L3 11 3= 22. 25 Z 8 6 13 7x 13 6o 7x 8 8- 6 3= 229 6 13 Z. [qu] 83 189 22 6 3=
+L4 8 3= Z 25 3= 22 25 12 Z 8- 6 8- 6 9 20 6 23 7x 2196 3= 19 18 3= Z 13 9.
+L5 66 22 23 6o 7x 133 8 23 7x 12 7 18 Z 13 3= 7x 23 22 Z 8. 12 7x 8 Z 8-? 6
+L6 13 3= Z 22 23 Z 25 18 20 7x 22 23 2_ 9 12 6 Z 12 7x 86 Z [qu] 866   # mancha sobre «2_ 9»
+L7 3= 19 23 7x 189 12 16 7x 20 7x 22 17 Z 14 26 17 23 2 [qu] 18 3 Z 22 2e   # «26» con el 6 alto
+L8 2919 [qu] 20 7x 22 186 20 Z 22 23 3= 19 7x. Z 9 222 136 8 129 25 13 7x
+L9 . 3= 19 Z 12 172 22 2e 22 3= 1_ 19 3=? 15 7x 12 6 3=   # manchas; al final, rayas de relleno
+L10 3= 17 [qu] 2322? Z 23 Z [Gu] 2017 3= 15 Z 2e 136 7x 8 23 3 19 15 Z.   # delante, la marca de párrafo «r»
+L11 129 3= 19 8 9o 11 3= 86 7x [qu] 209 3= 8 3= 17 8=? 3 19 20 22 3= 19 13 Z.   # «''» encima del 8 de «17 8=?»
+L12 8 3 209 3 13 8= 3 8 20 3= 22 Z 22 [qu] 23 3= 19 1322 2226 119 3= 19   # al final, una raya inclinada
+L13 14 6 19. 25 16 Z 8 23 Z 2 15 7x 22 Z 3= 17 3= 8 86 3= 22 9 66 13 Z   # al final, una raya inclinada
+L14 13 8= Z 25 9o 13 Z 22. 12 7x 19 3= 17 2 3= 6 3= 19 20 7x.
+# Sigue en claro: «. Los an... / gran con el primero por no se hauer podido hallar el que los hazie. / g.de N. S.r la muy mag.ca persona de V.m. y acreciente. de Lon/dres 26 de Hebrero 1579.»
